@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1779413234 source:c:\users\emmanuel sellu\desktop\ecobank\todo_list\main.cpp
+	"TodoSystem.h"
+
+1779413234 c:\users\emmanuel sellu\desktop\ecobank\todo_list\include\todosystem.h
+	<vector>
+	"User.h"
+	"Task.h"
+
+1779413234 c:\users\emmanuel sellu\desktop\ecobank\todo_list\include\user.h
+	<string>
+	<iostream>
+
+1779413234 c:\users\emmanuel sellu\desktop\ecobank\todo_list\include\task.h
+	<string>
+	<iostream>
+
+1779413234 source:c:\users\emmanuel sellu\desktop\ecobank\todo_list\src\task.cpp
+	"Task.h"
+
+1779413234 source:c:\users\emmanuel sellu\desktop\ecobank\todo_list\src\todosystem.cpp
+	"TodoSystem.h"
+	<iostream>
+	<limits>
+
+1779413234 source:c:\users\emmanuel sellu\desktop\ecobank\todo_list\src\user.cpp
+	"User.h"
+
